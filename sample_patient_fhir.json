@@ -1,0 +1,38 @@
+{
+    "resourceType": "Patient",
+    "id": "d341a4c9-b9d7-4d8f-b0df-6ff9c03d8dbf",
+    "active": true,
+    "name": [
+        {
+            "use": "official",
+            "family": "Singh",
+            "given": [
+                "Priya"
+            ]
+        }
+    ],
+    "gender": "male",
+    "birthDate": "1965-12-27",
+    "telecom": [
+        {
+            "system": "phone",
+            "value": "+91-8251-30633",
+            "use": "home"
+        },
+        {
+            "system": "email",
+            "value": "priya.singh59@outlook.com"
+        }
+    ],
+    "address": [
+        {
+            "use": "home",
+            "line": [
+                "Flat 209, Sector 35"
+            ],
+            "city": "Chandigarh",
+            "state": "CH",
+            "postalCode": "160019"
+        }
+    ]
+}

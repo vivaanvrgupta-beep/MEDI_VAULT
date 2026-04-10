@@ -1,0 +1,38 @@
+{
+    "resourceType": "Patient",
+    "id": "86296212-b052-4bb7-a880-26504dfb8b6c",
+    "active": true,
+    "name": [
+        {
+            "use": "official",
+            "family": "Hutchinson",
+            "given": [
+                "Jose"
+            ]
+        }
+    ],
+    "gender": "male",
+    "birthDate": "2011-07-20",
+    "telecom": [
+        {
+            "system": "phone",
+            "value": "(560)603-2590x3721",
+            "use": "home"
+        },
+        {
+            "system": "email",
+            "value": "jose.hutchinson@gmail.com"
+        }
+    ],
+    "address": [
+        {
+            "use": "home",
+            "line": [
+                "39987 Michael Dam Apt. 950"
+            ],
+            "city": "Loganfurt",
+            "state": "NJ",
+            "postalCode": "28648"
+        }
+    ]
+}
